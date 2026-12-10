@@ -611,3 +611,14 @@ blockquote.statement cite { display: block; margin-top: 1rem; font-style: normal
   .donate-panel { padding: 1.4rem; }
   .exhibit figcaption .cap { font-size: .92rem; }
 }
+
+/* ---------- Poster cards (Productions) ---------- */
+.prod-head { font-size: 1.4rem; letter-spacing: .16em; text-transform: uppercase; }
+.poster-cards { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.poster-cards .card-media { aspect-ratio: 2 / 3; background: #0d0c0b; display: block; }
+.poster-cards .card-media img { object-fit: contain; }
+.poster-cards .card-body .role {
+  font-family: var(--serif-display); font-size: .74rem; letter-spacing: .16em; text-transform: uppercase;
+  color: var(--burgundy); margin-bottom: .6rem;
+}
+.muted-link { opacity: .55; cursor: default; }
